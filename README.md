@@ -1,67 +1,56 @@
-# Hi, I'm Saqib Alam Ansari 👋
+# Saqib Alam Ansari
 
-I’m an Integrated PhD student in DSAI at IIIT Bangalore, working across machine learning, deep learning, computer graphics, and data-driven AI systems.
+**Data Scientist | AI/ML Researcher**
 
-I enjoy building practical AI/ML solutions, especially in the intersection of deep learning, LLMs, and applied analytics. My work has included fraud detection, generative AI tools, ETL pipelines, and end-to-end ML workflows.
+I am currently pursuing a Master of Science (Research) in Data Science and Artificial Intelligence at the International Institute of Information Technology, Bangalore (IIIT-B).
 
-## About Me
+My work and interests span machine learning, deep learning, computer vision, and generative AI. I enjoy exploring research problems, understanding the underlying methods, and translating ideas into practical implementations. I am particularly interested in efficient machine learning systems, 3D vision, geospatial AI, and the application of AI in real-world problems.
 
-* **Current role:** Integrated PhD Student, IIIT Bangalore
-* **Research interests:** Deep Learning, Computer Graphics, Digital Twin Geometric Reconstruction, UAV LiDAR Point Cloud Analytics
-* **Background:** Data Science professional with experience in Python, ML, LLMs, and LangChain-based applications
-* **Focus:** Turning data into deployable, measurable products
+## Research
 
-## Tech Stack
+I have authored and co-authored research papers in machine learning, computer vision, geospatial AI, and human information interaction. My recent work includes:
 
-* **Languages:** Python, SQL
-* **ML / AI:** Scikit-learn, TensorFlow, Hugging Face, LLMs, LangChain
-* **Data:** NumPy, Pandas, Statistics, EDA
-* **Visualization:** Matplotlib, Seaborn, Power BI, Tableau
-* **Databases:** MySQL, Vector DB
-* **Tools:** Git, GitHub
-
-## Experience
-
-**Data Scientist Intern — Zuno General Insurance**
-Worked on fraud detection, risk-based encoding, renewal analytics, ETL pipelines, and dashboarding.
-
-**Data Scientist Intern — Aspire Pay Later**
-Built automated data-cleaning pipelines, engineered features from fintech logs, and supported model development on large-scale borrower data.
-
-**Data Scientist Intern — iNeuron**
-Worked on end-to-end analysis and reporting for Amazon sales data.
+- **Routing Beats Latency (TMLR, 2026):** First-Touch Routing, an input-adaptive approach for selecting vision models before inference to improve the accuracy-latency trade-off.
+- **BFEL (KDIR, 2026):** Building footprint extraction from airborne LiDAR point clouds using convolutional neural networks and geometric methods.
+- **Consensus Clustering of Free Viewing Gaze Data (IEEE Access, 2026):** An unsupervised framework for analysing gaze patterns using multiple consensus clustering techniques.
+- **Water Potability Prediction (IEEE ICRITO, 2022):** Machine learning-based water potability prediction using prediction-based missing value imputation.
 
 ## Projects
 
-* **Cold E-Mail / Cover Letter Generator using LLMs**
+Some of my work focuses on building complete machine learning systems rather than isolated models.
 
-  * Personalized cold email and cover letter generation
-  * Integrated multiple LLMs for flexible text generation
-  * Built as a real-time system with template-based outputs
+- **Machine Failure Prediction:** An end-to-end MLOps pipeline using scikit-learn, DVC, MLflow, FastAPI, Docker, and Evidently, with model evaluation, deployment, automated testing, and drift monitoring.
+- **Loan Underwriting and Credit Risk Copilot:** A credit risk assessment system combining LightGBM, SHAP, LangGraph, and RAG for explainable underwriting and policy-based assistance.
+- **First-Touch Routing:** Implementation and experimentation around lightweight input-adaptive routing for heterogeneous vision models.
 
-* **End-to-End ML Project for Water Potability**
+## Experience
 
-  * Data preprocessing, feature engineering, and model building
-  * Hyperparameter tuning and evaluation
-  * Published a conference paper on the project
+I have professional experience across insurance, fintech, and sales analytics.
+
+At Zuno General Insurance, I worked on motor fraud detection, risk-based feature engineering, and insurance analytics. At Aspire Pay Later, I worked with large-scale financial datasets, delinquency modelling, and feature engineering. My earlier experience at iNeuron involved sales analytics and business reporting.
 
 ## Education
 
-* **Integrated PhD (DSAI)** — IIIT Bangalore
-* **B.Tech. in Computer and Data Science** — Maharishi University of Information Technology
+**Master of Science (Research) in Data Science and Artificial Intelligence**  
+International Institute of Information Technology, Bangalore  
+August 2025 – Present | GPA: 3.85/4.0
 
-## Achievements
+**Bachelor of Technology in Computer Science (Data Science)**  
+Maharishi University of Information Technology  
+September 2020 – June 2024 | CGPA: 9.0/10
 
-* Qualified **GATE 2025** in Data Science
-* Published a paper on water potability prediction
-* Mentored and anchored multiple college fests
+## Technical Interests and Tools
 
-## Find Me
+**Machine Learning:** Scikit-learn, PyTorch, XGBoost, LightGBM, Feature Engineering, Model Evaluation
 
-* **GitHub:** `@saqibalam-datascience`
-* **LinkedIn:** [`Saqib Alam Ansari`](https://www.linkedin.com/in/saqib-alam-ansari/)
-* **Email:** `saqib.ansari@iiitb.ac.in` / `saqibdatascience@gmail.com`
+**Deep Learning:** Neural Networks, CNNs, Transformers, Computer Vision, Natural Language Processing
 
----
+**Generative AI:** LangChain, LangGraph, Hugging Face, RAG, Embeddings, Vector Databases, AI Agents
 
-Thanks for visiting my profile.
+**MLOps:** DVC, MLflow, Docker, FastAPI, Streamlit, GitHub Actions, Evidently
+
+**Data Science:** Python, SQL, NumPy, Pandas, Statistics, Data Visualisation, PostgreSQL
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/saqib-alam-ansari/) | [GitHub](https://github.com/saqibalam-datascience) | [Email](mailto:saqibdatascience@gmail.com)
